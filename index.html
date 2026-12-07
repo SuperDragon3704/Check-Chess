@@ -273,6 +273,16 @@ button,input,select{font:inherit;color:inherit}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script>
+/* If the app scripts never start, say so instead of looking frozen. */
+setTimeout(function () {
+  if (window.__czLoaded) return;
+  var b = document.createElement('div');
+  b.style.cssText = 'position:fixed;left:24px;right:24px;bottom:24px;z-index:99;padding:16px 20px;border-radius:14px;background:#2b2b31;color:#e4e4e7;font:14px/1.5 system-ui,sans-serif;border:1px solid rgba(255,255,255,.1)';
+  b.innerHTML = '<b>Chess Zen couldn\u2019t start.</b> Open <a style="color:#92b07e" href="js/app.js">js/app.js</a> — if that page is a 404, the <code>js</code> folder is missing from your repo. Otherwise press F12 and check the Console for red errors (an ad blocker can also block cdnjs.cloudflare.com or unpkg.com).';
+  document.body.appendChild(b);
+}, 4000);
+</script>
 <script type="module" src="js/app.js"></script>
 
 </body>
